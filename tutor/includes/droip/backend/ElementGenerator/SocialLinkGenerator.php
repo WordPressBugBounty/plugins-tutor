@@ -31,7 +31,7 @@ trait SocialLinkGenerator {
 		$target      = isset( $settings['target'] ) && $settings['target'] ? '_blank' : '';
 		$user_id     = isset( $this->options['user'] ) ? $this->options['user']['ID'] : false;
 		$link        = $this->get_social_link( $social_type, $user_id, $this->options );
-		return "<a $this->attributes href=$link target=$target>" . $this->generate_child_elements() . '</a>';
+		return "<a $this->attributes href=\"" . esc_url( $link ) . '" target="' . esc_attr( $target ) . '">' . $this->generate_child_elements() . '</a>';
 	}
 
 

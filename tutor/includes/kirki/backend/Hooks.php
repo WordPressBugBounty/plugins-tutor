@@ -817,15 +817,15 @@ class Hooks
                 $user_id = isset($args['options'], $args['options']['user']) ? $args['options']['user']['ID'] : false;
 
                 if ($dynamicContent['value'] === 'TUTOR_LMS-instructor-facebook') {
-                    return get_user_meta($user_id, '_tutor_profile_facebook', true);
+                    return esc_url_raw(get_user_meta($user_id, '_tutor_profile_facebook', true));
                 } else if ($dynamicContent['value'] === 'TUTOR_LMS-instructor-twitter') {
-                    return get_user_meta($user_id, '_tutor_profile_twitter', true);
+                    return esc_url_raw(get_user_meta($user_id, '_tutor_profile_twitter', true));
                 } else if ($dynamicContent['value'] === 'TUTOR_LMS-instructor-linkedin') {
-                    return get_user_meta($user_id, '_tutor_profile_linkedin', true);
+                    return esc_url_raw(get_user_meta($user_id, '_tutor_profile_linkedin', true));
                 } else if ($dynamicContent['value'] === 'TUTOR_LMS-instructor-website') {
-                    return get_user_meta($user_id, '_tutor_profile_website', true);
+                    return esc_url_raw(get_user_meta($user_id, '_tutor_profile_website', true));
                 } else if ($dynamicContent['value'] === 'TUTOR_LMS-instructor-github') {
-                    return get_user_meta($user_id, '_tutor_profile_github', true);
+                    return esc_url_raw(get_user_meta($user_id, '_tutor_profile_github', true));
                 }
             }
         } elseif (isset($args['settings'])) {

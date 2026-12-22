@@ -14,6 +14,7 @@ return array(
     'Tutor\\GDPR\\' => array($baseDir . '/GDPR'),
     'Tutor\\Exceptions\\' => array($baseDir . '/exceptions'),
     'Tutor\\Ecommerce\\' => array($baseDir . '/ecommerce'),
+    'Tutor\\Database\\' => array($baseDir . '/database'),
     'Tutor\\Core\\' => array($baseDir . '/core'),
     'Tutor\\Components\\' => array($baseDir . '/components'),
     'Tutor\\Cache\\' => array($baseDir . '/cache'),

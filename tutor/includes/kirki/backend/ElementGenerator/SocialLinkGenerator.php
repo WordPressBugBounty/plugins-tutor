@@ -41,6 +41,6 @@ trait SocialLinkGenerator {
 			$user_id = $options['user']['ID'];
 		}
 		$url = get_user_meta( $user_id, '_tutor_profile_' . $social_type, true );
-		return $url ? $url : '#';
+		return $url ? esc_url( $url ) : '#';
 	}
 }

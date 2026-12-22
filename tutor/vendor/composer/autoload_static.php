@@ -17,6 +17,7 @@ class ComposerStaticInit0ca87427174d807eec5eb1da955d3c9b
             'Tutor\\GDPR\\' => 11,
             'Tutor\\Exceptions\\' => 17,
             'Tutor\\Ecommerce\\' => 16,
+            'Tutor\\Database\\' => 15,
             'Tutor\\Core\\' => 11,
             'Tutor\\Components\\' => 17,
             'Tutor\\Cache\\' => 12,
@@ -56,6 +57,10 @@ class ComposerStaticInit0ca87427174d807eec5eb1da955d3c9b
         'Tutor\\Ecommerce\\' =>
         array (
             0 => __DIR__ . '/../..' . '/ecommerce',
+        ),
+        'Tutor\\Database\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/database',
         ),
         'Tutor\\Core\\' =>
         array (
